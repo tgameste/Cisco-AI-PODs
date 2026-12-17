@@ -1,0 +1,35 @@
+---
+# Nexus Dashboard 4.x for the IOFA site.
+# start_mode stays factory_preinstalled until an ISO URL and SHA-512 are set.
+# Network fields are null until the management, data, and CIMC subnets are known.
+nd_admin_username: admin
+nd_admin_pass_ref: ND_ADMIN_PASSWORD
+nd_intersight_prune_stale_targets: true
+
+nd_cluster_spec:
+  start_mode: factory_preinstalled
+  name: IOFA-ND-Cluster
+  implementation_type: LAN
+  iso:
+    url: null
+    sha512: null
+  network:
+    mgmt_subnet: null
+    mgmt_gateway: null
+    data_subnet: null
+    data_gateway: null
+    oob_subnet: null
+  internal_networks:
+    app_network: 198.18.0.1/16
+    service_network: 198.19.0.0/16
+  proxy:
+    skip: true
+  external_services:
+    management_service_ips: []
+    data_service_ips: []
+
+nd_runtime:
+  state_dir: state/
+  ca_bundle: null
+  verify_tls: true
+  cluster_bringup_timeout_s: 3600

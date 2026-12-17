@@ -1,0 +1,7 @@
+{
+  "marketplaceId": "6b11d583428da4ee99423be4",
+  "name": "splunk-agent-observability-platform-setup",
+  "skillVersion": "0.0.1",
+  "packageVersion": "0.1.3",
+  "reportingMode": "package"
+}

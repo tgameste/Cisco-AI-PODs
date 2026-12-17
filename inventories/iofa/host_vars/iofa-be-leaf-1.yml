@@ -1,0 +1,8 @@
+---
+be_switch:
+  fabric_key: backend
+  hostname: IOFA-BE-LEAF-1
+  role: leaf
+  mgmt_ip: null
+  username: admin
+  pass_ref: IOFA_BE_BACKEND_LEAF_1_PASSWORD

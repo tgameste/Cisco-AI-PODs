@@ -1,0 +1,15 @@
+---
+# Site-wide settings for the IOFA AI POD. Secrets stay in group_vars/vault.yml.
+intersight_api_uri: https://intersight.com
+intersight_account_name: healthcare-ai-os
+intersight_resource_group_name: iofa-infra-rtp
+intersight_organization_name: iofa-infra-os
+
+aipod:
+  domain_name: iofa.cisco.com
+  dns_servers: []
+  dns_search_domains:
+    - iofa.cisco.com
+  ntp_servers: []
+  ntp_preferred_server: null
+  timezone: America/New_York

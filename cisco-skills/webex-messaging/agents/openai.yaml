@@ -1,0 +1,5 @@
+author: "thombeck"
+interface:
+  icon: "assets/cisco.svg"
+  display_name: "Webex Messaging"
+  short_description: "Manage Webex messaging parity tasks"

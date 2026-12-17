@@ -1,0 +1,8 @@
+---
+be_switch:
+  fabric_key: backend
+  hostname: IOFA-BE-SPINE-1
+  role: spine
+  mgmt_ip: null
+  username: admin
+  pass_ref: IOFA_BE_BACKEND_SPINE_1_PASSWORD

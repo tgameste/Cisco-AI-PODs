@@ -1,0 +1,21 @@
+---
+# Copy to vault.yml, fill the values, and chmod 600. vault.yml is gitignored.
+# ND keys are the names the subsystem 01 playbook reads.
+# Switch keys are vault_<pass_ref in lowercase>.
+
+vault_nd_admin_password: "CHANGE_ME"
+vault_nd1_cimc_password: "CHANGE_ME"
+vault_nd2_cimc_password: "CHANGE_ME"
+vault_nd3_cimc_password: "CHANGE_ME"
+
+vault_iofa_be_fabric_switch_password: "CHANGE_ME"
+vault_iofa_be_backend_spine_1_password: "CHANGE_ME"
+vault_iofa_be_backend_spine_2_password: "CHANGE_ME"
+vault_iofa_be_backend_leaf_1_password: "CHANGE_ME"
+vault_iofa_be_backend_leaf_2_password: "CHANGE_ME"
+
+vault_intersight_api_key_id: "CHANGE_ME"
+vault_intersight_api_private_key: |
+  -----BEGIN EC PRIVATE KEY-----
+  CHANGE_ME
+  -----END EC PRIVATE KEY-----

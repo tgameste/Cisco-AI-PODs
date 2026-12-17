@@ -1,0 +1,18 @@
+---
+nd_node:
+  hostname: IOFA-ND-1
+  type: Primary
+  role: bootstrap
+  cimc:
+    ip: null
+    user: admin
+    pass_ref: ND1_CIMC_PASSWORD
+  mgmt:
+    ip: null
+    mask: null
+    gateway: null
+  data:
+    ip: null
+    mask: null
+    gateway: null
+    vlan: null

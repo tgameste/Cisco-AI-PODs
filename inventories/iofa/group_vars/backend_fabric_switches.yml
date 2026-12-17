@@ -1,0 +1,34 @@
+---
+# One backend AI fabric. Add an 800G fabric here only when those switches exist.
+be_fabrics:
+  - key: backend
+    name: IOFA-Backend
+    bgp_as: 65100
+    underlay_first_octet: 30
+    qos_policy: AI_Fabric_QOS_400G
+    license_tier: Premier
+    location:
+      name: Research Triangle Park, US
+      latitude: 35.8992
+      longitude: -78.8637
+
+be_fabric_features:
+  unified_fabric_type: aimlVxlanEbgp
+  bgp_as_mode: Multi-AS
+  enable_evpn: true
+  fabric_mtu: 9216
+  link_state_routing: ebgp
+  enable_ai_ml_qos_policy: true
+  enable_telemetry: true
+  telemetry_collection_mode: in_band
+  telemetry_streaming_protocol: ipv4
+  telemetry_vrf: Telemetry_VRF
+  telemetry_source_interface: loopback0
+  use_robot_password: true
+  switch_password_ref: IOFA_BE_FABRIC_SWITCH_PASSWORD
+  add_switches_without_reload: true
+  bfd: true
+  ptp: true
+  ptp_source_loopback_id: 0
+  ptp_domain_id: 0
+  real_time_backup: true

@@ -1,0 +1,33 @@
+---
+# Site inventory for the IOFA AI POD.
+# Nexus Dashboard and one backend fabric only. Addresses are unset.
+# Fill host_vars and group_vars before any playbook run.
+all:
+  hosts:
+    localhost:
+      ansible_connection: local
+      ansible_python_interpreter: "{{ ansible_playbook_python }}"
+  children:
+    nd_cluster:
+      children:
+        nd_bootstrap:
+          hosts:
+            nd-1:
+        nd_secondary:
+          hosts:
+            nd-2:
+            nd-3:
+      vars:
+        ansible_connection: local
+        ansible_python_interpreter: "{{ ansible_playbook_python }}"
+    backend_fabric_switches:
+      children:
+        backend_fabric_backend:
+          hosts:
+            iofa-be-spine-1:
+            iofa-be-spine-2:
+            iofa-be-leaf-1:
+            iofa-be-leaf-2:
+      vars:
+        ansible_connection: local
+        ansible_python_interpreter: "{{ ansible_playbook_python }}"

@@ -1,0 +1,18 @@
+---
+nd_node:
+  hostname: IOFA-ND-2
+  type: Primary
+  role: secondary
+  cimc:
+    ip: null
+    user: admin
+    pass_ref: ND2_CIMC_PASSWORD
+  mgmt:
+    ip: null
+    mask: null
+    gateway: null
+  data:
+    ip: null
+    mask: null
+    gateway: null
+    vlan: null
